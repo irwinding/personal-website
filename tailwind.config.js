@@ -4,26 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: { DEFAULT: "#14110f", 2: "#1d1916" },
-        paper: { DEFAULT: "#f3ece1", 2: "#ebe2d3" },
-        muted: "#8c7f72",
-        accent: "#d94f1e",
+        canvas: { DEFAULT: "#f5f5f1", 2: "#ececdf" },
+        ink:    "#0a0a0a",
+        muted:  "#6b6b6b",
+        line:   "#dcdcd2",
+        accent: "#1d4cff",
       },
       fontFamily: {
-        serif: ['"Fraunces"', "Times New Roman", "serif"],
-        mono: ['"JetBrains Mono"', "ui-monospace", "monospace"],
+        display: ['"IBM Plex Sans Condensed"', "system-ui", "sans-serif"],
+        mono:    ['"IBM Plex Mono"', "ui-monospace", "monospace"],
       },
       letterSpacing: {
-        tightest: "-0.035em",
-      },
-      animation: {
-        marquee: "marquee 38s linear infinite",
-      },
-      keyframes: {
-        marquee: {
-          from: { transform: "translateX(0)" },
-          to: { transform: "translateX(-50%)" },
-        },
+        tightest: "-0.04em",
       },
     },
   },

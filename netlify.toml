@@ -5,3 +5,7 @@
 [build.environment]
   NPM_FLAGS = "--version" # bypass Netlify's default npm install; pnpm handles it
 
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
