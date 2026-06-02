@@ -129,6 +129,11 @@ export const engagements: Engagement[] = [
             body: "Used a RabbitMQ mediator topology to decouple agent and file-processing services — async processing, message persistence, and retry semantics for reliability.",
           },
           {
+            discipline: "Backend",
+            heading: "SSE delivery with durable recovery",
+            body: "Streamed async job results to the browser over SSE instead of polling — the persistent connection survives user navigation without re-establishing. Persisted event metadata to the database as a recovery layer so in-flight events can be replayed if RabbitMQ goes down mid-flight. Routed events through a fanout exchange and enforced exactly-once processing so each event is handled once and only once regardless of retries.",
+          },
+          {
             discipline: "DevOps",
             heading: "Agent observability",
             body: "Instrumented agent traces with LangSmith to surface latency and tool-use bottlenecks, informing iterative improvements to prompt and tool-use design.",
